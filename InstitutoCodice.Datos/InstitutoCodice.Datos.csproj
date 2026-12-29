@@ -1,18 +1,18 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
-  </PropertyGroup>
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
 
-  <ItemGroup>
-    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.1" />
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.14" />
-  </ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.1" />
+		<PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
+	</ItemGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\InstitutoCodice.Negocio\InstitutoCodice.Negocio.csproj" />
-  </ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\InstitutoCodice.Negocio\InstitutoCodice.Negocio.csproj" />
+	</ItemGroup>
 
 </Project>
